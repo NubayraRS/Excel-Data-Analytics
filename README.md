@@ -27,6 +27,30 @@ This repository showcases my Excel-based data analytics projects completed durin
 | Module 5 | Power Query Data Cleaning | Data transformation, merging, appending, unpivoting |
 | Module 6 | Business Sales Dashboard | KPI reporting, DAX, interactive dashboards |
 
+## Practical Assessments
+
+In addition to the module-based projects, I completed practical assignments and live assessments to apply my Excel data analytics skills in an assessment-based environment.
+
+### Exam Week 1 – Assignment
+
+A practical assessment focused on applying Excel-based data analysis, business calculations, and reporting techniques learned throughout the course.
+
+[View Exam Week 1 Assignment](DA_Exam%20Week%201%20Assignment.xlsx)
+
+### Exam Week 1 – Live Test
+
+A live practical assessment designed to evaluate analytical thinking, problem-solving, accuracy, and the application of Excel techniques under time constraints.
+
+[View Exam Week 1 Live Test](DA_Exam%20week%201_Live%20Test.xlsx)
+
+### Competencies Demonstrated
+
+- Practical application of Excel skills
+- Analytical thinking and problem-solving
+- Business data interpretation
+- Accuracy and attention to detail
+- Time management
+
 ## Featured Project: Business Sales Dashboard
 
 ### Business Problem
@@ -37,11 +61,21 @@ Businesses need a centralized reporting solution to monitor sales performance, p
 
 Developed an interactive Excel dashboard by combining sales datasets, transforming data, creating analytical measures, and presenting key performance indicators.
 
+### Dashboard Preview
+
+![Business Sales Dashboard](excel-business-dashboard.png)
+
 ### Key Findings
 
-- Total Sales: 623,000
-- Total Quantity Sold: 160 units
-- Profit Margin: 25%
+| Key Performance Indicator | Value |
+|---|---:|
+| Total Sales | 2,492,000 |
+| Total Quantity Sold | 160 units |
+| Average Sales per Order | 62,300 |
+| Total Profit | 623,000 |
+| Total Cost | 1,869,000 |
+| Profit Margin | 25% |
+
 
 ### Dashboard Features
 
